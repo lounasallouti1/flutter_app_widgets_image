@@ -18,8 +18,32 @@ class MyApp extends StatelessWidget {
           centerTitle: true,
           backgroundColor: Colors.blueAccent,
         ),
-        body: Center(
-          child: Text('Bienvenue dans cet atelier!'),
+        body: Container(
+          alignment: Alignment.topCenter,
+          child: Column(
+            children: [
+              SizedBox(height: 20),
+              Text(
+                'Bienvenue!', 
+                style: TextStyle(
+                  fontSize: 24,
+                  fontWeight: FontWeight.bold,
+                  color:Colors.yellow, 
+                ),
+              ),
+              SizedBox(height: 20),
+              Image.network(
+                'https://picsum.photos/id/237/200', 
+                width: 200,
+              ),
+              SizedBox(height: 20),
+              Text(
+                'flutter',
+                textAlign: TextAlign.center,
+                style: TextStyle(fontSize: 16),
+              ),
+            ],
+          ),
         ),
       ),
     );
