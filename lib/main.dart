@@ -24,23 +24,43 @@ class MyApp extends StatelessWidget {
             children: [
               SizedBox(height: 20),
               Text(
-                'Bienvenue!', 
+                'Mon atelier Flutter personnalisé !', // 2. Texte changé
                 style: TextStyle(
                   fontSize: 24,
                   fontWeight: FontWeight.bold,
-                  color:Colors.yellow, 
+                  color: Colors.red, // 2. Couleur changée
                 ),
               ),
               SizedBox(height: 20),
               Image.network(
-                'https://picsum.photos/id/237/200', 
+                'https://picsum.photos/id/237/200', // 3. Image différente (un chien)
                 width: 200,
               ),
               SizedBox(height: 20),
               Text(
-                'flutter',
+                'Découvrez comment construire une interface simple et élégante.',
                 textAlign: TextAlign.center,
                 style: TextStyle(fontSize: 16),
+              ),
+              
+              // Étape 4: Boutons
+              SizedBox(height: 30),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                children: [
+                  ElevatedButton(
+                    onPressed: () {
+                      print("Tu as cliqué sur Commencer.");
+                    },
+                    child: Text('Commencer'),
+                  ),
+                  OutlinedButton(
+                    onPressed: () {
+                      print("Tu as cliqué sur En savoir plus.");
+                    },
+                    child: Text('En savoir plus'),
+                  ),
+                ],
               ),
             ],
           ),
